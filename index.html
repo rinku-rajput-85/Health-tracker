@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Health Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>Health Tracker</h1>
+<nav>
+<button onclick="showPage('home')">Home</button>
+<button onclick="showPage('tracker')">Tracker</button>
+<button onclick="showPage('diet')">Diet</button>
+<button onclick="showPage('exercise')">Exercise</button>
+<button onclick="showPage('insights')">Insights</button>
+</nav>
+</header>
+
+<!-- PAGE 1 HOME -->
+<div id="home" class="page" style="display:block">
+<h2>Welcome to Health Tracker</h2>
+<p>Track your daily Health!</p>
+<div class="card">
+<h3>Today's mood!</h3>
+<button onclick="setMood('😄')">😄</button>
+<button onclick="setMood('😐')">😐</button>
+<button onclick="setMood('😞')">😞</button>
+<p id="moodText">choose mood</p>
+</div>
+</div>
+
+<!-- PAGE 2 TRACKER -->
+<div id="tracker" class="page">
+<h2>Today's Log</h2>
+<div class="card">
+<h3>Water Tracker</h3>
+<p>Glass: <span id="water">0</span> / 8</p>
+<button onclick="addWater()">+ Add Glass</button>
+</div>
+<div class="card">
+<h3>Steps</h3>
+<input type="number" id="steps" placeholder="Steps likho">
+<button onclick="checkSteps()">Check</button>
+<p id="stepsResult"></p>
+</div>
+</div>
+
+<!-- PAGE 3 DIET -->
+<div id="diet" class="page">
+<h2>Diet Plan</h2>
+<div class="card"><b>Breakfast:</b> Poha / Oats + Fruit</div>
+<div class="card"><b>Lunch:</b> Roti + Dal + Sabzi + Salad</div>
+<div class="card"><b>Dinner:</b> Khichdi / Soup + Salad</div>
+<div class="card">
+<h3>BMI Calculator</h3>
+<input type="number" id="weight" placeholder="Weight kg me">
+<input type="number" id="height" placeholder="Height feet me">
+<button onclick="calcBMI()">Calculate</button>
+<p id="bmiResult"></p>
+</div>
+</div>
+
+<!-- PAGE 4 EXERCISE -->
+<div id="exercise" class="page">
+<h2>Exercise</h2>
+<div class="card">🚶 Walk - 30 min <button onclick="done(this)">Done</button></div>
+<div class="card">🧘 Yoga - 10 min <button onclick="done(this)">Done</button></div>
+<div class="card">💪 Pushup - 10 <button onclick="done(this)">Done</button></div>
+</div>
+
+<!-- PAGE 5 INSIGHTS -->
+<div id="insights" class="page">
+<h2>Insights</h2>
+<div class="card">
+<p>Total Water: <span id="totalWater">0</span> glass</p>
+<p>Total Exercise Done: <span id="totalEx">0</span></p>
+</div>
+<p>Roz thoda-thoda healthy raho, bas yahi funda hai.</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
