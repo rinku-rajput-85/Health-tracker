@@ -19,7 +19,7 @@ function addWater(){
     document.getElementById("water").innerText = water;
     document.getElementById("totalWater").innerText = water;
     if(water == 8){
-        alert("Shabash! 8 glass completed");
+        alert("Good job! You have done today's target");
     }
 }
 
@@ -29,7 +29,7 @@ function checkSteps(){
     if(s >= 8000){
         document.getElementById("stepsResult").innerText = "Cool! Target Completed";
     } else {
-        document.getElementById("stepsResult").innerText = "Thoda aur chalo, 8000 target hai";
+        document.getElementById("stepsResult").innerText = "Walk a little more, the target is 8000";
     }
 }
 
@@ -39,7 +39,7 @@ function calcBMI(){
     let hFeet = document.getElementById("height").value;
     let hMeter = hFeet * 0.3048;
     let bmi = w / (hMeter * hMeter);
-    document.getElementById("bmiResult").innerText = "Aapka BMI hai: " + bmi.toFixed(2);
+    document.getElementById("bmiResult").innerText = "Your BMI: " + bmi.toFixed(2);
 }
 
 // Exercise
